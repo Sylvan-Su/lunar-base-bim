@@ -51,7 +51,7 @@
 | [`tools/`](tools/) | 数据处理、地形点表导出、图件合成与报告生成的 Python / PowerShell 脚本 23 个 |
 | [`dynamo/`](dynamo/) | Dynamo 地质块体试验脚本 `geology_block.py` |
 
-> **HotMap3D 综合基地原生工程（121 MB）**：超过 GitHub 单文件 100 MB 的限制，不随仓库提交，作为 Release 附件提供 → [`LunarBase_Comprehensive.skf`](https://github.com/liuyun-jay/lunar-base-bim/releases/download/v1.0/LunarBase_Comprehensive.skf)（即 `月面基地_综合.skf`，GitHub 附件名不支持中文）。仓库内保留了轻量交换网格 `.3ds` 与地质模型的原生 `.skf`。
+> **HotMap3D 综合基地原生工程（121 MB）**：超过 GitHub 单文件 100 MB 的限制，不随仓库提交，作为 Release 附件提供 → [`LunarBase_Comprehensive.skf`](https://github.com/Sylvan-Su/lunar-base-bim/releases/download/v1.0/LunarBase_Comprehensive.skf)（即 `月面基地_综合.skf`，GitHub 附件名不支持中文）。仓库内保留了轻量交换网格 `.3ds` 与地质模型的原生 `.skf`。
 
 ## 🔬 技术路线
 
@@ -70,7 +70,7 @@
 
 **直接看模型**：安装 Autodesk Revit 2018，打开 [`models/revit/月面基地_综合.rvt`](models/revit/月面基地_综合.rvt) 与 [`models/revit/月面地质_对应模型.rvt`](models/revit/月面地质_对应模型.rvt)，文件内置命名三维视图。暂不装 Revit 可先看 [`figs/Revit看模型指南.png`](figs/Revit看模型指南.png)。
 
-**轻量预览**：用 HotMap3D 打开 `models/hotmap/` 下的 `.skf` / `.3ds`；综合基地的 HotMap 原生工程请到 [Releases · v1.0](https://github.com/liuyun-jay/lunar-base-bim/releases/tag/v1.0) 下载 `LunarBase_Comprehensive.skf`。打开 3DS 时若提示贴图，请让同目录的 `T00.PNG`–`T41.PNG` 随文件一起。
+**轻量预览**：用 HotMap3D 打开 `models/hotmap/` 下的 `.skf` / `.3ds`；综合基地的 HotMap 原生工程请到 [Releases · v1.0](https://github.com/Sylvan-Su/lunar-base-bim/releases/tag/v1.0) 下载 `LunarBase_Comprehensive.skf`。打开 3DS 时若提示贴图，请让同目录的 `T00.PNG`–`T41.PNG` 随文件一起。
 
 **从源码构建**：`revit/src/` 是插件源文件，仓库未附 `.csproj`。新建引用 Revit 2018 `RevitAPI.dll`、`RevitAPIUI.dll` 的 C# 类库项目，加入全部 `.cs` 编译为 DLL。安装时把 [`revit/LunarBIM.addin`](revit/LunarBIM.addin) 复制到 `%APPDATA%\Autodesk\Revit\Addins\2018\`，并把其中的 `<Assembly>` 改为本机 DLL 绝对路径。生成入口为 `CmdBuild`（地上基地）与 `CmdGeo`（地质模型）；在日志目录的 `AUTORUN.txt` 中写 `BUILD` 或 `GEO` 可触发批处理。
 
@@ -87,4 +87,4 @@
 ---
 
 **课程**：BIM 技术概论　·　华北水利水电大学 地球科学与工程学院　·　地质工程（汪胡桢实验班）　·　2026 年 12 月
-**作者**：苏世龙（[liuyun-jay](https://github.com/liuyun-jay)）、杜家赫
+**作者**：苏世龙（[Sylvan-Su](https://github.com/Sylvan-Su)）、杜家赫
