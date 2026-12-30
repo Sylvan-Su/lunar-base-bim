@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>LunarBIM</Name>
+    <Assembly>D:\BIM课程\revit\LunarBIM.dll</Assembly>
+    <AddInId>8a3f0b4b-1e2d-4f7a-9d33-6c1f0d2b55aa</AddInId>
+    <FullClassName>LunarBIM.App</FullClassName>
+    <VendorId>BIM</VendorId>
+    <VendorDescription>BIM course project</VendorDescription>
+  </AddIn>
+</RevitAddIns>

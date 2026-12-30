@@ -1,0 +1,9 @@
+# transient / OS files
+__pycache__/
+*.pyc
+Thumbs.db
+.DS_Store
+._*
+*.tmp
+~$*
+
