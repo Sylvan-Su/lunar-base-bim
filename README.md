@@ -9,6 +9,13 @@
 
 ![月面综合基地 · 总览](figs/基地渲染/总览-英雄.png)
 
+## 📄 课程报告
+
+| 文件 | 说明 |
+|---|---|
+| [`report/月面基地BIM综合报告.pdf`](report/月面基地BIM综合报告.pdf) | 排版定稿，46 页，14.7 MB |
+| [`report/月面基地BIM综合报告.docx`](report/月面基地BIM综合报告.docx) | 可编辑 Word 源稿，14.2 MB |
+
 ## ✨ 项目亮点
 
 | 地上基地 | 对应地质模型 | Revit C# 插件 | 成果视图 |
@@ -34,6 +41,7 @@
 
 | 路径 | 内容 |
 |---|---|
+| [`report/`](report/) | 课程报告定稿：PDF（46 页）与可编辑 DOCX |
 | [`figs/`](figs/) | 59 张 PNG：Revit 导出视图、四/六视图拼图、剖面图、HotMap 截图与看模型指南 |
 | [`models/revit/`](models/revit/) | 正式 Revit 2018 模型：`月面基地_综合.rvt`（41.6 MB）、`月面地质_对应模型.rvt`（9.0 MB） |
 | [`models/hotmap/`](models/hotmap/) | 交换网格 `月面基地_综合.3ds`（13.0 MB）、`月面地质_对应.3ds`、HotMap 原生 `月面地质_HotMap原生.skf`，以及 3DS 材质引用的纯色贴图 `T00.PNG`–`T41.PNG` |
